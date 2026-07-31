@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "HAST-CrimeNet: Heterogeneity-Aware Spatiotemporal Learning for Cross-Source Crime-Risk Classification in Bangladesh"
+message: "If you use this software, please cite the associated paper and this repository."
+type: software
+authors:
+  - family-names: "Author"
+    given-names: "One"
+  - family-names: "Author"
+    given-names: "Two"
+version: 0.1.0
+date-released: 2026-07-31
+license: MIT
+repository-code: "https://github.com/USERNAME/HAST-CrimeNet"
+keywords:
+  - crime-risk classification
+  - spatiotemporal learning
+  - tabular learning
+  - calibration
+  - Bangladesh

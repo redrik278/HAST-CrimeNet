@@ -1,0 +1,47 @@
+# Edit only the right-hand raw column names after inspecting each downloaded file.
+crimedatabd:
+  input_glob: data/raw/crimedatabd/*.csv
+  columns:
+    date: incident_date
+    year: incident_year
+    month: incident_month
+    administrative_unit: incident_district
+    division: incident_division
+    crime_category: crime
+    count: null
+    total_population: total_population
+    household: household
+    avg_temp: avg_temp
+    humidity: humidity
+    precip: precip
+    visibility: visibility
+  category_map:
+    murder: Murder
+    rape: Rape
+    assault: Assault
+    robbery: Robbery
+    kidnap: Kidnap
+    kidnapping: Kidnap
+    bodyfound: Body Found
+    body_found: Body Found
+    body recovery: Body Found
+
+dmp:
+  input_csv: data/raw/dmp/dmp_monthly_verified.csv
+  columns:
+    month: month
+    administrative_unit: administrative_unit
+    crime_category: crime_category
+    count: count
+  category_map:
+    murder: Murder
+    rape: Rape
+    robbery: Robbery
+    kidnap: Kidnap
+    kidnapping: Kidnap
+
+cross_source_common_categories:
+  - Murder
+  - Rape
+  - Robbery
+  - Kidnap

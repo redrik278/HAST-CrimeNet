@@ -1,0 +1,10 @@
+variant,delta_macro_f1
+No temporal attention,-0.024
+No source adapter,-0.021
+No gated fusion,-0.016
+No spatial attention,-0.014
+No domain alignment,-0.011
+No missingness embedding,-0.009
+Cross-entropy (no focal),-0.008
+No cyclic time encoding,-0.007
+No temperature scaling,-0.001

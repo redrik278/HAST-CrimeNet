@@ -1,0 +1,2 @@
+model:
+  use_temporal_encoder: false

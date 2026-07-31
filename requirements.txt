@@ -1,0 +1,9 @@
+# Install PyTorch 2.5.1 separately with the CUDA 12.4 index before this file.
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.6.1
+PyYAML==6.0.2
+matplotlib==3.9.2
+joblib==1.4.2
+tqdm==4.67.1

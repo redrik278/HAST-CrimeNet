@@ -1,0 +1,81 @@
+experiment:
+  name: hast_crimenet
+  seeds: [13, 21, 42, 87, 101]
+  deterministic: true
+
+paths:
+  harmonized_csv: data/processed/harmonized_monthly.csv
+  output_root: outputs
+
+split:
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  group_by_source: true
+
+features:
+  sequence_length: 6
+  rolling_windows: [3, 6]
+  temporal_value: count
+  context_columns:
+    - total_population
+    - household
+    - population_per_household
+    - avg_temp
+    - humidity
+    - precip
+    - visibility
+  retain_missingness_masks: true
+
+risk:
+  lower_quantile: 0.33
+  upper_quantile: 0.67
+  group_columns: [source, crime_category]
+
+model:
+  d_model: 128
+  temporal_layers: 3
+  spatial_layers: 2
+  attention_heads: 4
+  hidden_dim: 256
+  adapter_bottleneck: 32
+  dropout: 0.15
+  use_source_adapter: true
+  use_temporal_encoder: true
+  use_spatial_encoder: true
+  use_context_encoder: true
+  use_gated_fusion: true
+  use_time_encoding: true
+
+training:
+  batch_size: 128
+  optimizer: adamw
+  learning_rate: 0.0002
+  weight_decay: 0.0001
+  max_epochs: 300
+  patience: 30
+  focal_gamma: 2.0
+  domain_loss_weight: 0.05
+  smoothness_loss_weight: 0.02
+  gradient_clip_norm: 1.0
+  mixed_precision: true
+  num_workers: 0
+
+calibration:
+  enabled: true
+  max_iter: 100
+
+statistics:
+  bootstrap_replicates: 2000
+  alpha: 0.05
+  block_columns: [source, administrative_unit, target_month]
+
+hardware:
+  cpu: Intel Core i9-14900K
+  gpu: NVIDIA GeForce RTX 4090 24GB
+  ram: 64GB DDR5
+  operating_system: Ubuntu 22.04.5 LTS
+  python: 3.11.9
+  pytorch: 2.5.1
+  scikit_learn: 1.6.1
+  cuda: 12.4
+  cudnn: 9.1

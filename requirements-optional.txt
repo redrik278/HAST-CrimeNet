@@ -1,0 +1,5 @@
+# Optional recent tabular baselines. Verify their licenses and checkpoint versions.
+tabpfn>=2.0
+tabicl>=2.0
+pytabkit>=1.7
+thop>=0.1.1

@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+
+# Raw/restricted data
+data/raw/**
+!data/raw/.gitkeep
+!data/raw/README.md
+
+# Generated artifacts
+outputs/**
+!outputs/.gitkeep
+paper/figures/*.pdf
+paper/figures/*.svg
+paper/figures/*.png
+!paper/figures/README.md
+checkpoints/
+wandb/
+mlruns/
+
+# Pretrained model caches
+.tabpfn/
+.tabicl/
+*.ckpt
+*.pt
+*.pth

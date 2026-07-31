@@ -1,0 +1,2 @@
+model:
+  use_spatial_encoder: false

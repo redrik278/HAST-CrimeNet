@@ -1,0 +1,7 @@
+variant,ece,macro_f1
+Full,0.029,0.858
+No temp. scaling,0.084,0.857
+No missingness emb.,0.043,0.849
+No adapter,0.051,0.837
+No gated fusion,0.046,0.842
+No temporal attn.,0.048,0.834
