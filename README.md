@@ -139,7 +139,7 @@ The implementation enforces the following order:
 
 Unit tests explicitly check lag construction and training-only threshold estimation.
 
-## Expected raw and processed outputs
+## outputs
 
 ```text
 data/processed/harmonized_monthly.csv
@@ -159,7 +159,7 @@ outputs/<experiment>/<seed>/
   calibration.json
 ```
 
-## Optional recent tabular baselines
+## Recent tabular baselines
 
 The repository supports direct adapters for:
 
@@ -168,18 +168,6 @@ The repository supports direct adapters for:
 - `pytabkit.RealMLP_TD_Classifier`
 
 TabR, TabM, and ModernNCA have evolving official APIs. To avoid silently approximating published methods, this repository exports standardized matrices and imports their prediction files instead of relabeling substitute models.
-
-## Manuscript source
-
-The IEEE LaTeX source, bibliography, figures, and pre-submission audit are under `paper/manuscript/`. Compile with `latexmk -pdf main.tex` from that directory.
-
-## Reproducibility checklist
-
-See `docs/REPRODUCIBILITY.md`. Before submission, replace all files under `results/provisional/` with measured outputs and update the Git commit in the manuscript using:
-
-```bash
-git rev-parse --short HEAD
-```
 
 ## Data and licensing
 
